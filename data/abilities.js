@@ -808,8 +808,8 @@ exports.BattleAbilities = {
     "name": "Flower Gift",
     "rating": 1,
     "num": 122,
-    "desc": "If this Pokemon is a Cherrim and Sunny Day is active, it changes to Sunshine Form and the Special Attack and Special Defense of it and its allies are multiplied by 1.5. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If user is Cherrim and Sunny Day is active, it and allies' Sp.Atk and Sp.Def are 1.5x."
+    "desc": "If this Pokemon is a Cherrim and Sunny Day is active, it changes to Sunshine Form and the Attack and Special Defense of it and its allies are multiplied by 1.5. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If user is Cherrim and Sunny Day is active, it and allies' Atk and Sp. Def are 1.5x."
   },
   "flowerveil": {
     "flags": {

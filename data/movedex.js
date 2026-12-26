@@ -4185,8 +4185,8 @@ exports.BattleMovedex = {
     },
     "target": "normal",
     "type": "Poison",
-    "desc": "Has a 50% chance to cause the target to either fall asleep, become poisoned, or become paralyzed.",
-    "shortDesc": "50% chance to sleep, poison, or paralyze target."
+    "desc": "Has a 30% chance to cause the target to either fall asleep, become poisoned, or become paralyzed.",
+    "shortDesc": "30% chance to sleep, poison, or paralyze target."
   },
   "disable": {
     "num": 50,
@@ -16917,9 +16917,9 @@ exports.BattleMovedex = {
     "num": 6079,
     "accuracy": 95,
     "basePower": 95,
+    "isNonstandard": "RC",
     "category": "Physical",
     "name": "Rubble Rocket",
-    "isNonstandard": "RC",
     "pp": 5,
     "priority": 0,
     "flags": {

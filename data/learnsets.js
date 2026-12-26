@@ -28929,9 +28929,6 @@ exports.BattleLearnsets = {
       "thunderpunch": [
         "9M"
       ],
-      "thunderwave": [
-        "9M"
-      ],
       "uproar": [
         "9M"
       ],
@@ -64334,9 +64331,6 @@ exports.BattleLearnsets = {
   },
   "taurospaldeacombat": {
     "learnset": {
-      "aquajet": [
-        "9M"
-      ],
       "assurance": [
         "9L15"
       ],
@@ -64417,9 +64411,6 @@ exports.BattleLearnsets = {
       "ragingbull": [
         "9L35"
       ],
-      "ragingfury": [
-        "9M"
-      ],
       "raindance": [
         "9M"
       ],
@@ -64479,16 +64470,19 @@ exports.BattleLearnsets = {
       "takedown": [
         "9M"
       ],
+      "terablast": [
+        "9M"
+      ],
       "thief": [
         "9M"
       ],
       "thrash": [
         "9L50"
       ],
-      "trailblaze": [
+      "throatchop": [
         "9M"
       ],
-      "wavecrash": [
+      "trailblaze": [
         "9M"
       ],
       "wildcharge": [
@@ -64518,8 +64512,8 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "closecombat": [
-        "9M",
-        "9L60"
+        "9L60",
+        "9M"
       ],
       "curse": [
         "9M",
@@ -64557,21 +64551,27 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "flamecharge": [
-        "9M",
-        "9L15"
+        "9L15",
+        "9M"
       ],
       "flamethrower": [
         "9M"
       ],
       "flareblitz": [
-        "9M",
-        "9L55"
+        "9L55",
+        "9M"
+      ],
+      "frustration": [
+        "9M"
       ],
       "gigaimpact": [
         "9M"
       ],
       "headbutt": [
         "9L20"
+      ],
+      "hiddenpower": [
+        "9M"
       ],
       "highhorsepower": [
         "9M"
@@ -64601,8 +64601,11 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "rest": [
-        "9M",
-        "9L40"
+        "9L40",
+        "9M"
+      ],
+      "return": [
+        "9M"
       ],
       "reversal": [
         "9M"
@@ -64617,8 +64620,8 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "scaryface": [
-        "9M",
-        "9L25"
+        "9L25",
+        "9M"
       ],
       "sleeptalk": [
         "9M"
@@ -64675,8 +64678,8 @@ exports.BattleLearnsets = {
         "9L5"
       ],
       "zenheadbutt": [
-        "9M",
-        "9L30"
+        "9L30",
+        "9M"
       ]
     }
   },
@@ -64701,8 +64704,8 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "closecombat": [
-        "9M",
-        "9L60"
+        "9L60",
+        "9M"
       ],
       "curse": [
         "9M",
@@ -64733,11 +64736,17 @@ exports.BattleLearnsets = {
       "facade": [
         "9M"
       ],
+      "frustration": [
+        "9M"
+      ],
       "gigaimpact": [
         "9M"
       ],
       "headbutt": [
         "9L20"
+      ],
+      "hiddenpower": [
+        "9M"
       ],
       "highhorsepower": [
         "9M"
@@ -64770,8 +64779,11 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "rest": [
-        "9M",
-        "9L40"
+        "9L40",
+        "9M"
+      ],
+      "return": [
+        "9M"
       ],
       "reversal": [
         "9M"
@@ -64786,8 +64798,8 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "scaryface": [
-        "9M",
-        "9L25"
+        "9L25",
+        "9M"
       ],
       "sleeptalk": [
         "9M"
@@ -64847,8 +64859,8 @@ exports.BattleLearnsets = {
         "9L5"
       ],
       "zenheadbutt": [
-        "9M",
-        "9L30"
+        "9L30",
+        "9M"
       ]
     }
   },
@@ -94276,6 +94288,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "endeavor": [
+        "9L52",
         "9M"
       ],
       "endure": [
@@ -94378,9 +94391,6 @@ exports.BattleLearnsets = {
       ],
       "psychup": [
         "9M"
-      ],
-      "pursuit": [
-        "9L52"
       ],
       "raindance": [
         "9M"
@@ -262055,9 +262065,6 @@ exports.BattleLearnsets = {
       "doubleteam": [
         "9M"
       ],
-      "dracometeor": [
-        "9M"
-      ],
       "drainingkiss": [
         "9L1",
         "9L15",
@@ -286074,9 +286081,6 @@ exports.BattleLearnsets = {
       "takedown": [
         "9M"
       ],
-      "teleport": [
-        "9M"
-      ],
       "temperflare": [
         "9M"
       ],
@@ -286471,9 +286475,6 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "thunderfang": [
-        "9M"
-      ],
-      "thunderwave": [
         "9M"
       ],
       "torchsong": [
@@ -289391,6 +289392,7 @@ exports.BattleLearnsets = {
         "9L5"
       ],
       "crunch": [
+        "9L37",
         "9M"
       ],
       "curse": [
@@ -292624,6 +292626,9 @@ exports.BattleLearnsets = {
       "switcheroo": [
         "9E"
       ],
+      "tagout": [
+        "9M"
+      ],
       "takedown": [
         "9M"
       ],
@@ -292719,9 +292724,6 @@ exports.BattleLearnsets = {
         "9L25",
         "9M"
       ],
-      "focusenergy": [
-        "9L15"
-      ],
       "frustration": [
         "9M"
       ],
@@ -292790,6 +292792,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "rest": [
+        "9L15",
         "9M"
       ],
       "return": [
@@ -292889,9 +292892,6 @@ exports.BattleLearnsets = {
         "9L25",
         "9M"
       ],
-      "focusenergy": [
-        "9L15"
-      ],
       "frustration": [
         "9M"
       ],
@@ -292969,6 +292969,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "rest": [
+        "9L15",
         "9M"
       ],
       "return": [
@@ -293034,6 +293035,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "crunch": [
+        "9L44",
         "9M"
       ],
       "dig": [
@@ -293102,9 +293104,6 @@ exports.BattleLearnsets = {
         "9L6",
         "9M"
       ],
-      "knockoff": [
-        "9L44"
-      ],
       "leer": [
         "9L1"
       ],
@@ -293168,6 +293167,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "crunch": [
+        "9L50",
         "9M"
       ],
       "dig": [
@@ -293238,9 +293238,6 @@ exports.BattleLearnsets = {
       ],
       "ironhead": [
         "9M"
-      ],
-      "knockoff": [
-        "9L50"
       ],
       "leer": [
         "9L1"
@@ -293317,6 +293314,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "crunch": [
+        "9L55",
         "9M"
       ],
       "dig": [
@@ -293419,9 +293417,6 @@ exports.BattleLearnsets = {
       "ironhead": [
         "9M"
       ],
-      "knockoff": [
-        "9L55"
-      ],
       "leer": [
         "9L1"
       ],
@@ -293495,9 +293490,6 @@ exports.BattleLearnsets = {
         "9M",
         "9E"
       ],
-      "celebrate": [
-        "9M"
-      ],
       "chillingwater": [
         "9M"
       ],
@@ -293559,7 +293551,8 @@ exports.BattleLearnsets = {
         "9L47"
       ],
       "muddywater": [
-        "9L39"
+        "9L39",
+        "9M"
       ],
       "nastyplot": [
         "9L43",
@@ -293843,9 +293836,6 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "thunderfang": [
-        "9M"
-      ],
-      "thunderwave": [
         "9M"
       ],
       "trailblaze": [
@@ -294989,9 +294979,6 @@ exports.BattleLearnsets = {
       "scaryface": [
         "9M"
       ],
-      "seedbomb": [
-        "9M"
-      ],
       "skyattack": [
         "9M",
         "9E"
@@ -295504,7 +295491,8 @@ exports.BattleLearnsets = {
         "9E"
       ],
       "metalclaw": [
-        "9L17"
+        "9L17",
+        "9M"
       ],
       "meteorbeam": [
         "9M"
@@ -295608,9 +295596,6 @@ exports.BattleLearnsets = {
       ],
       "visegrip": [
         "9L1"
-      ],
-      "waterspout": [
-        "9M"
       ],
       "xscissor": [
         "9L29",
@@ -296875,9 +296860,6 @@ exports.BattleLearnsets = {
       "alluringvoice": [
         "9M"
       ],
-      "ancientpower": [
-        "9L6"
-      ],
       "babydolleyes": [
         "9L15"
       ],
@@ -296903,6 +296885,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "crunch": [
+        "9L40",
         "9M"
       ],
       "dazzlinggleam": [
@@ -296910,6 +296893,9 @@ exports.BattleLearnsets = {
       ],
       "dig": [
         "9M"
+      ],
+      "disarmingvoice": [
+        "9L6"
       ],
       "doubleedge": [
         "9L33",
@@ -296944,9 +296930,6 @@ exports.BattleLearnsets = {
       ],
       "icefang": [
         "9M"
-      ],
-      "knockoff": [
-        "9L40"
       ],
       "lastresort": [
         "9L45",
@@ -297061,9 +297044,6 @@ exports.BattleLearnsets = {
       "alluringvoice": [
         "9M"
       ],
-      "ancientpower": [
-        "9L6"
-      ],
       "babydolleyes": [
         "9L15"
       ],
@@ -297091,6 +297071,7 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "crunch": [
+        "9L47",
         "9M"
       ],
       "dazzlinggleam": [
@@ -297098,6 +297079,9 @@ exports.BattleLearnsets = {
       ],
       "dig": [
         "9M"
+      ],
+      "disarmingvoice": [
+        "9L6"
       ],
       "doubleedge": [
         "9L38",
@@ -297141,9 +297125,6 @@ exports.BattleLearnsets = {
       ],
       "icefang": [
         "9M"
-      ],
-      "knockoff": [
-        "9L47"
       ],
       "lastresort": [
         "9L53",
@@ -298842,9 +298823,6 @@ exports.BattleLearnsets = {
       "focusblast": [
         "9M"
       ],
-      "focusenergy": [
-        "9M"
-      ],
       "frustration": [
         "9M"
       ],
@@ -299084,9 +299062,6 @@ exports.BattleLearnsets = {
       "faketears": [
         "9M"
       ],
-      "freezedry": [
-        "9M"
-      ],
       "frustration": [
         "9M"
       ],
@@ -299162,7 +299137,8 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "psyshock": [
-        "9L63"
+        "9L63",
+        "9M"
       ],
       "rest": [
         "9M"
@@ -300076,6 +300052,7 @@ exports.BattleLearnsets = {
         "9L49"
       ],
       "sludgewave": [
+        "9L49",
         "9M"
       ],
       "solarbeam": [
@@ -301019,9 +300996,6 @@ exports.BattleLearnsets = {
       "confuseray": [
         "9M"
       ],
-      "darkpulse": [
-        "9L42"
-      ],
       "dazzlinggleam": [
         "9L28",
         "9M"
@@ -301130,9 +301104,6 @@ exports.BattleLearnsets = {
       "magicalleaf": [
         "9M"
       ],
-      "megahorn": [
-        "9L77"
-      ],
       "metronome": [
         "9M"
       ],
@@ -301143,6 +301114,7 @@ exports.BattleLearnsets = {
         "9L56"
       ],
       "nightslash": [
+        "9L42",
         "9M"
       ],
       "poisonjab": [
@@ -301679,9 +301651,6 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "energyball": [
-        "9M"
-      ],
-      "entrainment": [
         "9M"
       ],
       "facade": [
@@ -302452,13 +302421,13 @@ exports.BattleLearnsets = {
         "9M"
       ],
       "hyperbeam": [
+        "9L98",
         "9M"
       ],
       "lightscreen": [
         "9M"
       ],
       "lowkick": [
-        "9L98",
         "9M"
       ],
       "metalsound": [
@@ -303826,6 +303795,7 @@ exports.BattleLearnsets = {
         "9L36"
       ],
       "stunspore": [
+        "9L8",
         "9M"
       ],
       "substitute": [
@@ -304048,6 +304018,7 @@ exports.BattleLearnsets = {
         "9L40"
       ],
       "stunspore": [
+        "9L8",
         "9M"
       ],
       "substitute": [

@@ -458,6 +458,7 @@ window.BattleItemsVanilla = {
   },
   "blackaugurite": {
     "name": "Black Augurite",
+    "spritenum": 762,
     "num": 1691,
     "gen": 8,
     "isNonstandard": "Legends",
@@ -503,6 +504,7 @@ window.BattleItemsVanilla = {
   },
   "blankplate": {
     "name": "Blank Plate",
+    "spritenum": 763,
     "num": 1780,
     "gen": 8,
     "isNonstandard": "Legends",
@@ -2363,7 +2365,8 @@ window.BattleItemsVanilla = {
     "name": "Greninjite",
     "spritenum": 560,
     "megaStone": {
-      "Greninja": "Greninja-Mega"
+      "Greninja": "Greninja-Mega",
+      "Greninja-Bond": "Greninja-Mega"
     },
     "itemUser": [
       "Greninja"
@@ -3012,6 +3015,7 @@ window.BattleItemsVanilla = {
   },
   "legendplate": {
     "name": "Legend Plate",
+    "spritenum": 764,
     "num": 1828,
     "gen": 8,
     "isNonstandard": "Legends",
@@ -4003,6 +4007,7 @@ window.BattleItemsVanilla = {
   },
   "peatblock": {
     "name": "Peat Block",
+    "spritenum": 765,
     "num": 1692,
     "gen": 8,
     "isNonstandard": "Legends",
@@ -7313,6 +7318,108 @@ window.BattleItemsVanilla = {
     "shortDesc": "If held by a Zygarde in Complete Forme, this item allows it to Mega Evolve in battle.",
     "desc": "If held by a Zygarde in Complete Forme, this item allows it to Mega Evolve in battle."
   },
+  "drashberry": {
+    "name": "Drash Berry",
+    "spritenum": 121,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Holder is cured if it is poisoned. Only removable by Knock Off. Single use.",
+    "desc": "Holder is cured if it is poisoned. Only removable by Knock Off. Single use."
+  },
+  "eggantberry": {
+    "name": "Eggant Berry",
+    "spritenum": 122,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Holder is cured of infatuation. Only removable by Knock Off. Single use.",
+    "desc": "Holder is cured of infatuation. Only removable by Knock Off. Single use."
+  },
+  "ginemaberry": {
+    "name": "Ginema Berry",
+    "spritenum": 123,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Restores holder's lowered stat stages to 0. Only removable by Knock Off. Single use.",
+    "desc": "Restores holder's lowered stat stages to 0. Only removable by Knock Off. Single use."
+  },
+  "pumkinberry": {
+    "name": "Pumkin Berry",
+    "spritenum": 125,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Holder is cured if it is frozen. Only removable by Knock Off. Single use.",
+    "desc": "Holder is cured if it is frozen. Only removable by Knock Off. Single use."
+  },
+  "tougaberry": {
+    "name": "Touga Berry",
+    "spritenum": 126,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Holder is cured of confusion. Only removable by Knock Off. Single use.",
+    "desc": "Holder is cured of confusion. Only removable by Knock Off. Single use."
+  },
+  "yagoberry": {
+    "name": "Yago Berry",
+    "spritenum": 127,
+    "isBerry": true,
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "num": 208,
+    "gen": 3,
+    "tags": [
+      "True Past"
+    ],
+    "isNonstandard": "Past",
+    "shortDesc": "Holder is cured if it is burned. Only removable by Knock Off. Single use.",
+    "desc": "Holder is cured if it is burned. Only removable by Knock Off. Single use."
+  },
   "berry": {
     "name": "Berry",
     "spritenum": 319,
@@ -7328,8 +7435,8 @@ window.BattleItemsVanilla = {
       "True Past"
     ],
     "isNonstandard": "Past",
-    "shortDesc": "(Gen 2) Restores 10 HP when at 1/2 max HP or less. Single use.",
-    "desc": "(Gen 2) Restores 10 HP when at 1/2 max HP or less. Single use."
+    "shortDesc": "(Gen 2) Restores 10 HP when below 1/2 max HP. Single use.",
+    "desc": "(Gen 2) Restores 10 HP when below 1/2 max HP. Single use."
   },
   "berserkgene": {
     "name": "Berserk Gene",
@@ -7395,8 +7502,8 @@ window.BattleItemsVanilla = {
       "True Past"
     ],
     "isNonstandard": "Past",
-    "shortDesc": "(Gen 2) Restores 30 HP when at 1/2 max HP or less. Single use.",
-    "desc": "(Gen 2) Restores 30 HP when at 1/2 max HP or less. Single use."
+    "shortDesc": "(Gen 2) Restores 30 HP when below 1/2 max HP. Single use.",
+    "desc": "(Gen 2) Restores 30 HP when below 1/2 max HP. Single use."
   },
   "iceberry": {
     "name": "Ice Berry",

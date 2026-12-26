@@ -2579,7 +2579,7 @@ window.BattlePokedexVanilla = {
     "eggGroups": [
       "Field"
     ],
-    "tier": "ZU"
+    "tier": "ZUBL"
   },
   "jigglypuff": {
     "num": 39,
@@ -21148,8 +21148,7 @@ window.BattlePokedexVanilla = {
       "spe": 67
     },
     "abilities": {
-      "0": "Flash Fire",
-      "H": "Flame Body"
+      "0": "Water Compaction"
     },
     "heightm": 2.8,
     "weightkg": 570,
@@ -43555,8 +43554,7 @@ window.BattlePokedexVanilla = {
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
@@ -43587,8 +43585,7 @@ window.BattlePokedexVanilla = {
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
@@ -43619,8 +43616,7 @@ window.BattlePokedexVanilla = {
       "spe": 92
     },
     "abilities": {
-      "0": "Commander",
-      "H": "Storm Drain"
+      "0": "Special Order"
     },
     "heightm": 0.3,
     "weightkg": 24,
@@ -44564,7 +44560,7 @@ window.BattlePokedexVanilla = {
     "eggGroups": [
       "Undiscovered"
     ],
-    "tier": "OU"
+    "tier": "Uber"
   },
   "ironvaliant": {
     "num": 1006,
@@ -48395,6 +48391,35 @@ window.BattlePokedexVanilla = {
     "eggGroups": [
       "Flying",
       "Monster"
+    ],
+    "gen": 9,
+    "tier": "CAP",
+    "isNonstandard": "CAP"
+  },
+  "mysteria": {
+    "num": -81,
+    "name": "Mysteria",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 131,
+      "atk": 66,
+      "def": 81,
+      "spa": 127,
+      "spd": 64,
+      "spe": 131
+    },
+    "abilities": {
+      "0": "Flower Veil",
+      "1": "Lingering Aroma"
+    },
+    "heightm": 1.9,
+    "weightkg": 80,
+    "color": "Green",
+    "eggGroups": [
+      "Grass"
     ],
     "gen": 9,
     "tier": "CAP",

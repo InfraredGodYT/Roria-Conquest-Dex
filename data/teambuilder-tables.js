@@ -12224,6 +12224,9 @@ exports.BattleTeambuilderTable = {
       "aquacutter": {
         "isNonstandard": "Future"
       },
+      "aquajaws": {
+        "isNonstandard": "Future"
+      },
       "aquastep": {
         "isNonstandard": "Future"
       },
@@ -12284,6 +12287,9 @@ exports.BattleTeambuilderTable = {
         "isNonstandard": "Future"
       },
       "chillingwater": {
+        "isNonstandard": "Future"
+      },
+      "chillingnibble": {
         "isNonstandard": "Future"
       },
       "chillyreception": {
@@ -12599,6 +12605,9 @@ exports.BattleTeambuilderTable = {
       "takeheart": {
         "isNonstandard": "Future"
       },
+      "tagout": {
+        "isNonstandard": "Future"
+      },
       "temperflare": {
         "isNonstandard": "Future"
       },
@@ -12612,6 +12621,9 @@ exports.BattleTeambuilderTable = {
         "desc": "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Rapid Spin or Substitute successfully. This effect is not stackable or reset by using this or another binding move."
       },
       "thunderclap": {
+        "isNonstandard": "Future"
+      },
+      "tidebreaker": {
         "isNonstandard": "Future"
       },
       "tidyup": {
@@ -22363,6 +22375,11 @@ exports.BattleTeambuilderTable = {
           "spe": 105
         }
       },
+      "zygarde": {
+        "abilities": {
+          "0": "Aura Break"
+        }
+      },
       "necturna": {
         "baseStats": {
           "hp": 64,
@@ -28459,9 +28476,6 @@ exports.BattleTeambuilderTable = {
       "venomdrench": {
         "isNonstandard": "Future"
       },
-      "aquajaws": {
-        "isNonstandard": "Future"
-      },
       "aromaticmist": {
         "isNonstandard": "Future"
       },
@@ -28481,9 +28495,6 @@ exports.BattleTeambuilderTable = {
         "desc": "Has a 30% chance to paralyze the target."
       },
       "boomburst": {
-        "isNonstandard": "Future"
-      },
-      "chillingnibble": {
         "isNonstandard": "Future"
       },
       "confide": {
@@ -28614,9 +28625,6 @@ exports.BattleTeambuilderTable = {
       },
       "taunt": {
         "desc": "Prevents the target from using non-damaging moves for its next three turns."
-      },
-      "tidebreaker": {
-        "isNonstandard": "Future"
       },
       "topsyturvy": {
         "isNonstandard": "Future"
@@ -285260,7 +285268,6 @@ exports.BattleTeambuilderTable = {
       "lucariomegaz",
       "magearna",
       "magearnaoriginal",
-      "magneton",
       "manaphy",
       "melmetal",
       "meowscarada",
@@ -285809,6 +285816,11 @@ exports.BattleTeambuilderTable = {
       "zoroark",
       "zoroarkhisui",
       "zygarde10",
+      [
+        "header",
+        "RU"
+      ],
+      "magneton",
       [
         "header",
         "NFEs not in a higher tier"
@@ -287033,7 +287045,7 @@ exports.BattleTeambuilderTable = {
       "magmar": "NFE",
       "magmortar": "UU",
       "magnemite": "LC",
-      "magneton": "OU",
+      "magneton": "RU",
       "magnezone": "UU",
       "makuhita": "LC",
       "malaconda": "CAP",
@@ -287809,15 +287821,15 @@ exports.BattleTeambuilderTable = {
       "AG": 82,
       "Uber": 85,
       "OU": 166,
-      "UUBL": 284,
-      "UU": 284,
-      "RU": 761,
-      "NU": 761,
-      "PU": 761,
-      "ZU": 761,
-      "New": 761,
-      "NFE": 761,
-      "LC": 895
+      "UUBL": 283,
+      "UU": 283,
+      "RU": 760,
+      "NU": 762,
+      "PU": 762,
+      "ZU": 762,
+      "New": 762,
+      "NFE": 762,
+      "LC": 896
     },
     "items": [
       [
@@ -496854,7 +496866,6 @@ exports.BattleTeambuilderTable = {
         "thunder": "",
         "thunderbolt": "",
         "thunderpunch": "",
-        "thunderwave": "",
         "uproar": "",
         "uturn": "",
         "vacuumwave": ""
@@ -497285,7 +497296,6 @@ exports.BattleTeambuilderTable = {
         "xscissor": ""
       },
       "taurospaldeacombat": {
-        "aquajet": "",
         "assurance": "",
         "bodypress": "",
         "bodyslam": "",
@@ -497312,7 +497322,6 @@ exports.BattleTeambuilderTable = {
         "outrage": "",
         "protect": "",
         "ragingbull": "",
-        "ragingfury": "",
         "raindance": "",
         "rest": "",
         "return": "",
@@ -497332,10 +497341,11 @@ exports.BattleTeambuilderTable = {
         "tackle": "",
         "tailwhip": "",
         "takedown": "",
+        "terablast": "",
         "thief": "",
         "thrash": "",
+        "throatchop": "",
         "trailblaze": "",
-        "wavecrash": "",
         "wildcharge": "",
         "workup": "",
         "zenheadbutt": ""
@@ -497360,8 +497370,10 @@ exports.BattleTeambuilderTable = {
         "flamecharge": "",
         "flamethrower": "",
         "flareblitz": "",
+        "frustration": "",
         "gigaimpact": "",
         "headbutt": "",
+        "hiddenpower": "",
         "highhorsepower": "",
         "hyperbeam": "",
         "ironhead": "",
@@ -497372,6 +497384,7 @@ exports.BattleTeambuilderTable = {
         "ragingbull": "",
         "raindance": "",
         "rest": "",
+        "return": "",
         "reversal": "",
         "rockslide": "",
         "rocktomb": "",
@@ -497414,8 +497427,10 @@ exports.BattleTeambuilderTable = {
         "endeavor": "",
         "endure": "",
         "facade": "",
+        "frustration": "",
         "gigaimpact": "",
         "headbutt": "",
+        "hiddenpower": "",
         "highhorsepower": "",
         "hydropump": "",
         "hyperbeam": "",
@@ -497427,6 +497442,7 @@ exports.BattleTeambuilderTable = {
         "ragingbull": "",
         "raindance": "",
         "rest": "",
+        "return": "",
         "reversal": "",
         "rockslide": "",
         "rocktomb": "",
@@ -497920,7 +497936,6 @@ exports.BattleTeambuilderTable = {
         "pounce": "",
         "protect": "",
         "psychup": "",
-        "pursuit": "",
         "raindance": "",
         "rest": "",
         "return": "",
@@ -500330,7 +500345,6 @@ exports.BattleTeambuilderTable = {
         "sunnyday": "",
         "tackle": "",
         "takedown": "",
-        "teleport": "",
         "temperflare": "",
         "terablast": "",
         "thunderfang": "",
@@ -500453,7 +500467,6 @@ exports.BattleTeambuilderTable = {
         "temperflare": "",
         "terablast": "",
         "thunderfang": "",
-        "thunderwave": "",
         "torchsong": "",
         "willowisp": "",
         "yawn": "",
@@ -502390,6 +502403,7 @@ exports.BattleTeambuilderTable = {
         "superfang": "",
         "swift": "",
         "switcheroo": "",
+        "tagout": "",
         "takedown": "",
         "taunt": "",
         "terablast": "",
@@ -502420,7 +502434,6 @@ exports.BattleTeambuilderTable = {
         "entrainment": "",
         "facade": "",
         "flail": "",
-        "focusenergy": "",
         "frustration": "",
         "growl": "",
         "hail": "",
@@ -502474,7 +502487,6 @@ exports.BattleTeambuilderTable = {
         "entrainment": "",
         "facade": "",
         "flail": "",
-        "focusenergy": "",
         "frustration": "",
         "gigaimpact": "",
         "growl": "",
@@ -502539,7 +502551,6 @@ exports.BattleTeambuilderTable = {
         "iciclecrash": "",
         "iciclespear": "",
         "icywind": "",
-        "knockoff": "",
         "leer": "",
         "outrage": "",
         "protect": "",
@@ -502583,7 +502594,6 @@ exports.BattleTeambuilderTable = {
         "iciclespear": "",
         "icywind": "",
         "ironhead": "",
-        "knockoff": "",
         "leer": "",
         "outrage": "",
         "protect": "",
@@ -502641,7 +502651,6 @@ exports.BattleTeambuilderTable = {
         "iciclespear": "",
         "icywind": "",
         "ironhead": "",
-        "knockoff": "",
         "leer": "",
         "outrage": "",
         "protect": "",
@@ -502662,7 +502671,6 @@ exports.BattleTeambuilderTable = {
       },
       "tatsugiri": {
         "batonpass": "",
-        "celebrate": "",
         "chillingwater": "",
         "counter": "",
         "dracometeor": "",
@@ -502764,7 +502772,6 @@ exports.BattleTeambuilderTable = {
         "thief": "",
         "thunderbolt": "",
         "thunderfang": "",
-        "thunderwave": "",
         "trailblaze": "",
         "uproar": "",
         "uturn": "",
@@ -503125,7 +503132,6 @@ exports.BattleTeambuilderTable = {
         "rubblerocket": "",
         "sandstorm": "",
         "scaryface": "",
-        "seedbomb": "",
         "skyattack": "",
         "sleeptalk": "",
         "snarl": "",
@@ -503316,7 +503322,6 @@ exports.BattleTeambuilderTable = {
         "throatchop": "",
         "trailblaze": "",
         "visegrip": "",
-        "waterspout": "",
         "xscissor": ""
       },
       "nacli": {
@@ -503707,7 +503712,6 @@ exports.BattleTeambuilderTable = {
       "fidough": {
         "agility": "",
         "alluringvoice": "",
-        "ancientpower": "",
         "babydolleyes": "",
         "batonpass": "",
         "bite": "",
@@ -503718,6 +503722,7 @@ exports.BattleTeambuilderTable = {
         "crunch": "",
         "dazzlinggleam": "",
         "dig": "",
+        "disarmingvoice": "",
         "doubleedge": "",
         "endeavor": "",
         "endure": "",
@@ -503729,7 +503734,6 @@ exports.BattleTeambuilderTable = {
         "hiddenpower": "",
         "howl": "",
         "icefang": "",
-        "knockoff": "",
         "lastresort": "",
         "lick": "",
         "mistyterrain": "",
@@ -503763,7 +503767,6 @@ exports.BattleTeambuilderTable = {
       "dachsbun": {
         "agility": "",
         "alluringvoice": "",
-        "ancientpower": "",
         "babydolleyes": "",
         "batonpass": "",
         "bite": "",
@@ -503775,6 +503778,7 @@ exports.BattleTeambuilderTable = {
         "crunch": "",
         "dazzlinggleam": "",
         "dig": "",
+        "disarmingvoice": "",
         "doubleedge": "",
         "drainingkiss": "",
         "endeavor": "",
@@ -503789,7 +503793,6 @@ exports.BattleTeambuilderTable = {
         "howl": "",
         "hyperbeam": "",
         "icefang": "",
-        "knockoff": "",
         "lastresort": "",
         "lick": "",
         "mistyterrain": "",
@@ -504310,7 +504313,6 @@ exports.BattleTeambuilderTable = {
         "flamethrower": "",
         "fling": "",
         "focusblast": "",
-        "focusenergy": "",
         "frustration": "",
         "gigaimpact": "",
         "grassknot": "",
@@ -504384,7 +504386,6 @@ exports.BattleTeambuilderTable = {
         "endure": "",
         "energyball": "",
         "faketears": "",
-        "freezedry": "",
         "frustration": "",
         "gigaimpact": "",
         "helpinghand": "",
@@ -504939,7 +504940,6 @@ exports.BattleTeambuilderTable = {
         "closecombat": "",
         "coaching": "",
         "confuseray": "",
-        "darkpulse": "",
         "dazzlinggleam": "",
         "destinybond": "",
         "disable": "",
@@ -504975,7 +504975,6 @@ exports.BattleTeambuilderTable = {
         "liquidation": "",
         "lowkick": "",
         "magicalleaf": "",
-        "megahorn": "",
         "metronome": "",
         "mistyterrain": "",
         "moonblast": "",
@@ -505125,7 +505124,6 @@ exports.BattleTeambuilderTable = {
         "darkpulse": "",
         "endure": "",
         "energyball": "",
-        "entrainment": "",
         "facade": "",
         "foulplay": "",
         "frustration": "",
@@ -638645,7 +638643,6 @@ exports.BattleTeambuilderTable = {
       "thunder": "9a",
       "thunderbolt": "9a",
       "thunderpunch": "9a",
-      "thunderwave": "9a",
       "uproar": "9a",
       "uturn": "9a",
       "vacuumwave": "9a"
@@ -649366,7 +649363,6 @@ exports.BattleTeambuilderTable = {
       "quickattack": "2"
     },
     "taurospaldeacombat": {
-      "aquajet": "9a",
       "assurance": "9a",
       "bodypress": "9a",
       "bodyslam": "9a",
@@ -649393,7 +649389,6 @@ exports.BattleTeambuilderTable = {
       "outrage": "9a",
       "protect": "9a",
       "ragingbull": "9a",
-      "ragingfury": "9a",
       "raindance": "9a",
       "rest": "9a",
       "return": "9a",
@@ -649413,10 +649408,11 @@ exports.BattleTeambuilderTable = {
       "tackle": "9a",
       "tailwhip": "9a",
       "takedown": "9a",
+      "terablast": "9a",
       "thief": "9a",
       "thrash": "9a",
+      "throatchop": "9a",
       "trailblaze": "9a",
-      "wavecrash": "9a",
       "wildcharge": "9a",
       "workup": "9a",
       "zenheadbutt": "9a"
@@ -649441,8 +649437,10 @@ exports.BattleTeambuilderTable = {
       "flamecharge": "9a",
       "flamethrower": "9a",
       "flareblitz": "9a",
+      "frustration": "9a",
       "gigaimpact": "9a",
       "headbutt": "9a",
+      "hiddenpower": "9a",
       "highhorsepower": "9a",
       "hyperbeam": "9a",
       "ironhead": "9a",
@@ -649453,6 +649451,7 @@ exports.BattleTeambuilderTable = {
       "ragingbull": "9a",
       "raindance": "9a",
       "rest": "9a",
+      "return": "9a",
       "reversal": "9a",
       "rockslide": "9a",
       "rocktomb": "9a",
@@ -649495,8 +649494,10 @@ exports.BattleTeambuilderTable = {
       "endeavor": "9ae",
       "endure": "9a",
       "facade": "9a",
+      "frustration": "9a",
       "gigaimpact": "9a",
       "headbutt": "9a",
+      "hiddenpower": "9a",
       "highhorsepower": "9a",
       "hydropump": "9a",
       "hyperbeam": "9a",
@@ -649508,6 +649509,7 @@ exports.BattleTeambuilderTable = {
       "ragingbull": "9a",
       "raindance": "9a",
       "rest": "9a",
+      "return": "9a",
       "reversal": "9a",
       "rockslide": "9a",
       "rocktomb": "9a",
@@ -658247,7 +658249,6 @@ exports.BattleTeambuilderTable = {
       "pounce": "9a",
       "protect": "9a",
       "psychup": "9a",
-      "pursuit": "9a",
       "raindance": "9a",
       "rest": "9a",
       "return": "9a",
@@ -708072,7 +708073,6 @@ exports.BattleTeambuilderTable = {
       "confusion": "9a",
       "dazzlinggleam": "9a",
       "doubleteam": "9a",
-      "dracometeor": "9a",
       "drainingkiss": "9a",
       "echoedvoice": "9a",
       "endure": "9a",
@@ -715338,7 +715338,6 @@ exports.BattleTeambuilderTable = {
       "sunnyday": "9a",
       "tackle": "9a",
       "takedown": "9a",
-      "teleport": "9a",
       "temperflare": "9a",
       "terablast": "9a",
       "thunderfang": "9a",
@@ -715461,7 +715460,6 @@ exports.BattleTeambuilderTable = {
       "temperflare": "9a",
       "terablast": "9a",
       "thunderfang": "9a",
-      "thunderwave": "9a",
       "torchsong": "9a",
       "willowisp": "9a",
       "yawn": "9a",
@@ -717398,6 +717396,7 @@ exports.BattleTeambuilderTable = {
       "superfang": "9a",
       "swift": "9a",
       "switcheroo": "9ae",
+      "tagout": "9a",
       "takedown": "9a",
       "taunt": "9a",
       "terablast": "9a",
@@ -717428,7 +717427,6 @@ exports.BattleTeambuilderTable = {
       "entrainment": "9ae",
       "facade": "9a",
       "flail": "9a",
-      "focusenergy": "9a",
       "frustration": "9a",
       "growl": "9a",
       "hail": "9a",
@@ -717482,7 +717480,6 @@ exports.BattleTeambuilderTable = {
       "entrainment": "9ae",
       "facade": "9a",
       "flail": "9a",
-      "focusenergy": "9a",
       "frustration": "9a",
       "gigaimpact": "9a",
       "growl": "9a",
@@ -717547,7 +717544,6 @@ exports.BattleTeambuilderTable = {
       "iciclecrash": "9a",
       "iciclespear": "9ae",
       "icywind": "9a",
-      "knockoff": "9a",
       "leer": "9a",
       "outrage": "9a",
       "protect": "9a",
@@ -717591,7 +717587,6 @@ exports.BattleTeambuilderTable = {
       "iciclespear": "9ae",
       "icywind": "9a",
       "ironhead": "9a",
-      "knockoff": "9a",
       "leer": "9a",
       "outrage": "9a",
       "protect": "9a",
@@ -717649,7 +717644,6 @@ exports.BattleTeambuilderTable = {
       "iciclespear": "9ae",
       "icywind": "9a",
       "ironhead": "9a",
-      "knockoff": "9a",
       "leer": "9a",
       "outrage": "9a",
       "protect": "9a",
@@ -717670,7 +717664,6 @@ exports.BattleTeambuilderTable = {
     },
     "tatsugiri": {
       "batonpass": "9ae",
-      "celebrate": "9a",
       "chillingwater": "9a",
       "counter": "9ae",
       "dracometeor": "9a",
@@ -717772,7 +717765,6 @@ exports.BattleTeambuilderTable = {
       "thief": "9a",
       "thunderbolt": "9a",
       "thunderfang": "9a",
-      "thunderwave": "9a",
       "trailblaze": "9a",
       "uproar": "9a",
       "uturn": "9a",
@@ -718133,7 +718125,6 @@ exports.BattleTeambuilderTable = {
       "rubblerocket": "9a",
       "sandstorm": "9a",
       "scaryface": "9a",
-      "seedbomb": "9a",
       "skyattack": "9ae",
       "sleeptalk": "9a",
       "snarl": "9a",
@@ -718324,7 +718315,6 @@ exports.BattleTeambuilderTable = {
       "throatchop": "9a",
       "trailblaze": "9a",
       "visegrip": "9a",
-      "waterspout": "9a",
       "xscissor": "9a"
     },
     "nacli": {
@@ -718715,7 +718705,6 @@ exports.BattleTeambuilderTable = {
     "fidough": {
       "agility": "9a",
       "alluringvoice": "9a",
-      "ancientpower": "9a",
       "babydolleyes": "9a",
       "batonpass": "9a",
       "bite": "9a",
@@ -718726,6 +718715,7 @@ exports.BattleTeambuilderTable = {
       "crunch": "9a",
       "dazzlinggleam": "9a",
       "dig": "9a",
+      "disarmingvoice": "9a",
       "doubleedge": "9a",
       "endeavor": "9a",
       "endure": "9a",
@@ -718737,7 +718727,6 @@ exports.BattleTeambuilderTable = {
       "hiddenpower": "9a",
       "howl": "9ae",
       "icefang": "9a",
-      "knockoff": "9a",
       "lastresort": "9a",
       "lick": "9a",
       "mistyterrain": "9a",
@@ -718771,7 +718760,6 @@ exports.BattleTeambuilderTable = {
     "dachsbun": {
       "agility": "9a",
       "alluringvoice": "9a",
-      "ancientpower": "9a",
       "babydolleyes": "9a",
       "batonpass": "9a",
       "bite": "9a",
@@ -718783,6 +718771,7 @@ exports.BattleTeambuilderTable = {
       "crunch": "9a",
       "dazzlinggleam": "9a",
       "dig": "9a",
+      "disarmingvoice": "9a",
       "doubleedge": "9a",
       "drainingkiss": "9a",
       "endeavor": "9a",
@@ -718797,7 +718786,6 @@ exports.BattleTeambuilderTable = {
       "howl": "9ae",
       "hyperbeam": "9a",
       "icefang": "9a",
-      "knockoff": "9a",
       "lastresort": "9a",
       "lick": "9a",
       "mistyterrain": "9a",
@@ -719318,7 +719306,6 @@ exports.BattleTeambuilderTable = {
       "flamethrower": "9a",
       "fling": "9a",
       "focusblast": "9a",
-      "focusenergy": "9a",
       "frustration": "9a",
       "gigaimpact": "9a",
       "grassknot": "9a",
@@ -719392,7 +719379,6 @@ exports.BattleTeambuilderTable = {
       "endure": "9a",
       "energyball": "9a",
       "faketears": "9a",
-      "freezedry": "9a",
       "frustration": "9a",
       "gigaimpact": "9a",
       "helpinghand": "9a",
@@ -719947,7 +719933,6 @@ exports.BattleTeambuilderTable = {
       "closecombat": "9a",
       "coaching": "9a",
       "confuseray": "9a",
-      "darkpulse": "9a",
       "dazzlinggleam": "9a",
       "destinybond": "9a",
       "disable": "9a",
@@ -719983,7 +719968,6 @@ exports.BattleTeambuilderTable = {
       "liquidation": "9a",
       "lowkick": "9a",
       "magicalleaf": "9a",
-      "megahorn": "9a",
       "metronome": "9a",
       "mistyterrain": "9a",
       "moonblast": "9a",
@@ -720133,7 +720117,6 @@ exports.BattleTeambuilderTable = {
       "darkpulse": "9a",
       "endure": "9a",
       "energyball": "9a",
-      "entrainment": "9a",
       "facade": "9a",
       "foulplay": "9a",
       "frustration": "9a",

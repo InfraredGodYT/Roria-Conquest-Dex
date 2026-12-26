@@ -652,8 +652,8 @@ window.BattleAbilitiesVanilla = {
     "name": "Embody Aspect (Cornerstone)",
     "rating": 3.5,
     "num": 304,
-    "shortDesc": "On switch-in, this Pokemon's Defense is raised by 1 stage.",
-    "desc": "On switch-in, this Pokemon's Defense is raised by 1 stage."
+    "shortDesc": "Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage.",
+    "desc": "Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage."
   },
   "embodyaspecthearthflame": {
     "flags": {
@@ -667,8 +667,8 @@ window.BattleAbilitiesVanilla = {
     "name": "Embody Aspect (Hearthflame)",
     "rating": 3.5,
     "num": 303,
-    "shortDesc": "On switch-in, this Pokemon's Attack is raised by 1 stage.",
-    "desc": "On switch-in, this Pokemon's Attack is raised by 1 stage."
+    "shortDesc": "Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage.",
+    "desc": "Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage."
   },
   "embodyaspectteal": {
     "flags": {
@@ -682,8 +682,8 @@ window.BattleAbilitiesVanilla = {
     "name": "Embody Aspect (Teal)",
     "rating": 3.5,
     "num": 301,
-    "shortDesc": "On switch-in, this Pokemon's Speed is raised by 1 stage.",
-    "desc": "On switch-in, this Pokemon's Speed is raised by 1 stage."
+    "shortDesc": "Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage.",
+    "desc": "Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage."
   },
   "embodyaspectwellspring": {
     "flags": {
@@ -697,8 +697,8 @@ window.BattleAbilitiesVanilla = {
     "name": "Embody Aspect (Wellspring)",
     "rating": 3.5,
     "num": 302,
-    "shortDesc": "On switch-in, this Pokemon's Special Defense is raised by 1 stage.",
-    "desc": "On switch-in, this Pokemon's Special Defense is raised by 1 stage."
+    "shortDesc": "Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage.",
+    "desc": "Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage."
   },
   "emergencyexit": {
     "flags": {},
@@ -2429,6 +2429,15 @@ window.BattleAbilitiesVanilla = {
     "num": 3,
     "shortDesc": "This Pokemon's Speed is raised 1 stage at the end of each full turn on the field.",
     "desc": "This Pokemon's Speed is raised by 1 stage at the end of each full turn it has been on the field."
+  },
+  "specialorder": {
+    "isNonstandard": "Future",
+    "flags": {},
+    "name": "Special Order",
+    "rating": 4,
+    "num": 320,
+    "shortDesc": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
+    "desc": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage."
   },
   "spicyspray": {
     "isNonstandard": "Future",

@@ -148,7 +148,7 @@ exports.BattlePokedex = {
       "Grass"
     ],
     "requiredItem": "Venusaurite",
-    "tier": "OU"
+    "tier": "UU"
   },
   "venusaurgmax": {
     "num": 3,
@@ -4623,7 +4623,7 @@ exports.BattlePokedex = {
     "eggGroups": [
       "Mineral"
     ],
-    "tier": "OU"
+    "tier": "RU"
   },
   "farfetchd": {
     "num": 83,
@@ -30296,8 +30296,8 @@ exports.BattlePokedex = {
     "weightkg": 23.5,
     "color": "Pink",
     "prevo": "Eevee",
-    "evoType": "levelExtra",
-    "evoCondition": "with a Fairy-type move and two levels of Affection",
+    "evoType": "levelHold",
+    "evoItem": "Affection Ribbon",
     "eggGroups": [
       "Field"
     ],
@@ -31254,7 +31254,8 @@ exports.BattlePokedex = {
       "spe": 95
     },
     "abilities": {
-      "0": "Aura Break"
+      "0": "Aura Break",
+      "S": "Power Construct"
     },
     "heightm": 5,
     "weightkg": 305,
